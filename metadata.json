@@ -1,0 +1,6 @@
+{
+  "name": "MTB Telemetry AI",
+  "description": "Dashboard escuro de telemetria para Mountain Bike com upload .FIT, Google Maps e fallback OpenStreetMap, análises e chat com IA, planejamento climático Open-Meteo e exportação do servidor Debian 13 (app.py).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
